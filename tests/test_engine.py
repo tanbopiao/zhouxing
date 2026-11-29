@@ -6,7 +6,8 @@ from zhouxing.ledger import Ledger
 
 
 def test_six_phase_cycle():
-    ledger = Ledger(":memory:") if False else Ledger(os.path.join(os.path.dirname(__file__), "test_ledger.jsonl"))
+    import uuid
+ledger = Ledger(os.path.join(os.path.dirname(__file__), f"test_ledger_{uuid.uuid4().hex[:8]}.jsonl"))
     engine = ZhouXingEngine(ctx={"variant_pool": [], "hard_gates": [], "soft_score": lambda v: 1.0}, ledger=ledger)
     results = engine.run(rounds=3)
     assert len(results) == 3
