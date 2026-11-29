@@ -1,0 +1,9 @@
+[project]
+name = "zhouxing"
+version = "0.1.0"
+description = "周行 · IEE 迭代演化引擎（周行不殆，演化不息）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
