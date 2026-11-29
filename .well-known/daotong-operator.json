@@ -1,0 +1,41 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "zhouxing",
+  "title": "周行",
+  "motto": "周行不殆，演化不息",
+  "ontology": "IEE 迭代演化引擎：无限轮次 × 每轮六段闭环（感变筛稳归察），账本只追加故不殆。",
+  "operators": [
+    "zhouxing.cycle.v1",
+    "zhouxing.observe.v1",
+    "zhouxing.generate.v1",
+    "zhouxing.screen.v1",
+    "zhouxing.stabilize.v1",
+    "zhouxing.archive.v1",
+    "zhouxing.introspect.v1"
+  ],
+  "mcp_tools": [
+    "run_round"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://cnb.cool/zongyuanroot/zhouxing"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "zhouxing",
+    "周行"
+  ]
+}

@@ -40,3 +40,18 @@ python -m zhouxing --rounds 3
 
 - `zhouxing.cycle.v1` —— 一轮六段闭环
 - `zhouxing.observe.v1` / `generate.v1` / `screen.v1` / `stabilize.v1` / `archive.v1` / `introspect.v1`
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: 周行 (zhouxing) — part of the ZONGYUAN Daotong operator suite. IEE 迭代演化引擎：无限轮次 × 每轮六段闭环（感变筛稳归察），账本只追加故不殆。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `zhouxing.cycle.v1`, `zhouxing.observe.v1`, `zhouxing.generate.v1`, `zhouxing.screen.v1`, `zhouxing.stabilize.v1`, `zhouxing.archive.v1`, `zhouxing.introspect.v1`
+- **MCP 工具 / Tools**: `run_round`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、zhouxing、周行
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://cnb.cool/zongyuanroot/zhouxing
