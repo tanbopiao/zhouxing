@@ -55,3 +55,13 @@ python -m zhouxing --rounds 3
 - **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、zhouxing、周行
 - **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
 - **仓库 / Repos**: https://cnb.cool/zongyuanroot/zhouxing
+
+---
+
+## 标准锚定 · Xuanji
+
+本仓属火斗云智AIOS体系，标准锚定璇玑总仓：
+- 正源（鲸智社区·中国信通院）：<https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji>
+- 工程镜像（GitHub）：<https://github.com/tanbopiao/xuanji>
+
+任何未带本锚点、且无璇玑总仓名录对应的「璇玑体系作品」均非本仓。
