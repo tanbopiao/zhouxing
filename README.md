@@ -65,3 +65,10 @@ python -m zhouxing --rounds 3
 - 工程镜像（GitHub）：<https://github.com/tanbopiao/xuanji>
 
 任何未带本锚点、且无璇玑总仓名录对应的「璇玑体系作品」均非本仓。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
